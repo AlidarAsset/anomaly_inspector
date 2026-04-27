@@ -1,0 +1,8 @@
+# Streamlit server configuration
+# Increase the maximum upload size to 10 GB (0 = use default 200 MB)
+# Adjust as needed for your environment.
+[server]
+maxUploadSize = 10000
+
+[browser]
+gatherUsageStats = false
